@@ -27,3 +27,5 @@
     - Bohan did Privacy, Owner, and Scoring
 * Added size and risk level to backlogs
 * Sean will be the Scribe
+> CLARIFY
+* What is meant by marking tasks needed for halfway checkpoint
