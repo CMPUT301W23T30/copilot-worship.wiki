@@ -1,6 +1,16 @@
 
 Welcome to the copilot-worship wiki!
 
+| CCID | GitHub Username| Name |
+| :---: | :---: |:---: |
+| smmadu | sean-madu | Sean M |
+| xinheng |TeaCookie | Sean |
+| clbao | clbao | Christine |
+| maarij1 | maarijwastaken | Maarj |
+| shuli |  JockLLLL | Shuli |
+| byao2 | Byao2 | Bohan |
+
+
 
 ***
 **MEETING MINUTES**
