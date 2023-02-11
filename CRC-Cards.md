@@ -1,3 +1,4 @@
+# TODO : REDO CUZ IDK HOW MAP WORKS
 ### Rough draft 
 ## Player 
 > Responsibility
@@ -23,6 +24,8 @@
 ## Database
 > Responsibility
    - manage Players and scores
+   - manage Map location??
 > collaborators 
    - Player
    - QR Code
+   - map
