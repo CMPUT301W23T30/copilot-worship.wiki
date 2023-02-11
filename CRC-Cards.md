@@ -40,4 +40,3 @@
 | :--- | :---: |
 | Camera and pictures? ||
 | Geo location Data ||
-| | |
