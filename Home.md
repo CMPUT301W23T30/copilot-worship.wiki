@@ -4,7 +4,7 @@ Welcome to the copilot-worship wiki!
 | CCID | GitHub Username| Name |
 | :---: | :---: |:---: |
 | smmadu | sean-madu | Sean M |
-| xinheng |TeaCookie | Sean |
+| xinheng |TeaCookie | Sean X|
 | clbao | clbao | Christine |
 | maarij1 | maarijwastaken | Maarj |
 | shuli |  JockLLLL | Shuli |
