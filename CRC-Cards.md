@@ -29,3 +29,12 @@
    - Player
    - QR Code
    - map
+
+## Photo
+> Responsibility
+   - provide access to back camera to take pictures?? camera class?
+   - has geo-data
+> Collaborators
+   - Player
+   - QR Code
+   - database
