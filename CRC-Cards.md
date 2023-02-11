@@ -1,19 +1,29 @@
 # TODO : Discuss in detail how its gonna work with the dB 
+
 ### Draft 
+
 # PLAYER
 ## Player 
 | Responsibilities| Collaborators |
 | :--- | :---: |
-|Player information |Database|
-|Player scores||
-|Player QR Codes||
+|Manage Player information |Database|
+|Manage Player scores||
+|Manage Player QR Codes||
 
 ## PlayerActivity
 | Responsibilities| Collaborators |
 | :--- | :---: |
-| Display Player Information | Player |
+| Display Player Information | PlayerController |
 | Display Player scores||
-| Player QR Codes||
+| Display Player QR Codes||
+
+## PlayerAdapter
+| Responsibilities| Collaborators |
+| :--- | :---: |
+| Notify PlayerActivity (UI) of Changes to Player | Player |
+|| PlayerActivity|
+|| Db|
+
 
 # QR CODE
 ## QRCode
@@ -28,11 +38,10 @@
 ## QRCodeActivity
 | Responsibilities| Collaborators |
 | :--- | :---: |
-| Display QR Code | Camera |
-| Display QR Code Scoring | Database |
+| Display QR Code | Player |
+| Display QR Code Scoring | QRCode |
 | Display QR Code geolocation ||
-|||
-|||
+| Display Fragment to add comments to QR Codes | |
 
 > QUESTION?  Where are we displaying pictures of the QR Codes
 
@@ -47,8 +56,9 @@
 ## MapActiviy
 | Responsibilities| Collaborators |
 | :--- | :---: |
-| QR Code location and score| Database |
-| Player who scanned QR Code? | |
+| Display QR Code location and score| Map |
+| Display Player who scanned QR Code? | |
+
 # DATABASE
 ## Db
 
@@ -68,3 +78,8 @@
 | :--- | :---: |
 | Camera and pictures? ||
 | Geo location Data ||
+
+## PhotoActivity 
+| Responsibilities| Collaborators |
+| :--- | :---: |
+| Display Camera Options before (or during? IDK how cams work) taking  picture ||
