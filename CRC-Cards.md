@@ -1,40 +1,34 @@
-# TODO : REDO CUZ IDK HOW MAP WORKS
 ### Rough draft 
 ## Player 
-> Responsibility
-   - manage Player score
-   - manage Player log in info
-   - manage Player QR codes and Geo location
-> collaborators 
-   - All
+| Responsibilities| Collaborators |
+| :--- | :---: |
+| Player Score | QR Code |
+| Player Login information | Map |
+| Player QR Codes| |
 
 ## QR Code
-> Responsibility
-   - have the score 
-   - have the mapping to visual and human readable name 
-> collaborators 
-   - All
+| Responsibilities| Collaborators |
+| :--- | :---: |
+| QR Code Score ||
+| Mapping to Visual and human readable name ||
 ## Map
 
-> Responsibility ????
-   - manage QR code locations
-> collaborators 
-   - QR Code 
+| Responsibilities| Collaborators |
+| :--- | :---: |
+| QR Code location| QR Code|
 
 ## Database
-> Responsibility
-   - manage Players and scores
-   - manage Map location??
-> collaborators 
-   - Player
-   - QR Code
-   - map
+| Responsibilities| Collaborators |
+| :--- | :---: |
+| Players and Scores | Player |
+| Map Locations | Map |
+| | QR Code |
+> Note: we add QR Code here to make extending functionality easier I'm the future(should we keep this?)
 
 ## Photo
-> Responsibility
-   - provide access to back camera to take pictures?? camera class?
-   - has geo-data
-> Collaborators
-   - Player
-   - QR Code
-   - database
+
+| Responsibilities| Collaborators |
+| :--- | :---: |
+| Camera and pictures? | Player |
+| Geo location Data | Database |
+| | QR Code |
