@@ -2,7 +2,6 @@
 
 ### Draft 
 
-# PLAYER
 ## Player 
 | Responsibilities| Collaborators |
 | :--- | :---: |
@@ -10,8 +9,6 @@
 |Manage Player scores||
 |Manage Player QR Codes||
 
-
-# QR CODE
 ## QRCode
 | Responsibilities| Collaborators |
 | :--- | :---: |
@@ -21,9 +18,7 @@
 | Geo location ||
 | Picture of Object QR Code from ||
 
-> QUESTION?  Where are we displaying pictures of the QR Codes
 
-# MAP
 ## Map
 
 | Responsibilities| Collaborators |
@@ -32,7 +27,6 @@
 | Player who scanned QR Code? | |
 
 
-# DATABASE
 ## Db
 
 | Responsibilities| Collaborators |
@@ -44,7 +38,6 @@
 
 > Note: we add QR Code here to make extending functionality easier I'm the future(should we keep this?)
 
-# PHOTO
 ## Photo
 
 | Responsibilities| Collaborators |
