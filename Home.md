@@ -17,6 +17,10 @@ Welcome to the copilot-worship wiki!
 * [CRC Cards ](https://github.com/CMPUT301W23T30/copilot-worship/wiki/CRC-Cards)
 
 ***
+**FIGMA Mockup**
+***
+* [Mockup](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Story-Board)
+***
 **MEETING MINUTES**
 
 ***
