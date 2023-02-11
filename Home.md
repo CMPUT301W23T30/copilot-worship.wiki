@@ -10,11 +10,17 @@ Welcome to the copilot-worship wiki!
 | shuli |  JockLLLL | Shuli |
 | byao2 | Byao2 | Bohan |
 
+***
+**CRC Cards**
+***
 
+* [CRC Cards ](https://github.com/CMPUT301W23T30/copilot-worship/wiki/CRC-Cards)
 
 ***
 **MEETING MINUTES**
 
 ***
 
-[Meeting 1](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---February-7-2023)
+* [Meeting 1](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---February-7-2023)
+
+* [Meeting 2](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---February-9-2023)
