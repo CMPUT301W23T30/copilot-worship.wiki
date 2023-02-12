@@ -12,7 +12,6 @@ Welcome to the copilot-worship wiki!
 
 ***
 **Part 2 Deliverables**
-***
 
 * [CRC Cards ](https://github.com/CMPUT301W23T30/copilot-worship/wiki/CRC-Cards)
 * [Mockup](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Story-Board)
@@ -20,8 +19,6 @@ Welcome to the copilot-worship wiki!
 
 ***
 **MEETING MINUTES**
-
-***
 
 * [Meeting 1](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---February-7-2023)
 
