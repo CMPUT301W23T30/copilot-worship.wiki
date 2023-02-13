@@ -1,6 +1,6 @@
 ## Product Backlog
 
-Our product backlog can be found [here](https://github.com/orgs/CMPUT301W23T30/projects/1/views/2). It contains all our user stories.\
+Our product backlog can be found [here](https://github.com/orgs/CMPUT301W23T30/projects/1/views/2). It contains all our user stories.
 
 ## Risk Level and Story Points
 
