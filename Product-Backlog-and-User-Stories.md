@@ -8,6 +8,6 @@ User stories are tagged with their risk level and story points in the backlog.
 * Priority is our **Risk Level**\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Low, Medium, High, Urgent
 * Size is the **Story Points**\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tiny (1), Small (2), Medium (3), Large (4), X-Large (5)**\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tiny (1), Small (2), Medium (3), Large (4), X-Large (5)
 
 User stories marked with "good first issue" are planned to be delivered by the halfway point checkpoint
