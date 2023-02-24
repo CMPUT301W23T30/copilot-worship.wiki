@@ -1,15 +1,20 @@
 # Collections
-- Player
-   - Player username
-   - Player contact information 
-   - QR Codes [This is a collection]
-      - Hash of player QR Code, to be used to reference the QR Collection
-      - Player comments on this specific QR Code
-
-- QR Code
-   - Score for this QR Code
-   - QR Hash
-   - Geolocation
-   - Picture of object/location
-   - Players Collection
-      - Player usernames to make it easier to search
+- Players
+   - username [document]
+     - PlayerInfo [collection]
+         - email [document]
+         - number [document]
+     - QRCodes [collection]
+       - hash [ document ]
+          - Comments [collection]
+             - comment[n] [documents] Where [n] is the current number of the comment
+         
+- QRCodes
+   - hash [document]
+      - QRInfo [collection]
+         - geolocation 
+         - picture
+         - score
+      - Players [collection]
+         - user[n] [documents]
+ 
