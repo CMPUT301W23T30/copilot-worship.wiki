@@ -1,7 +1,7 @@
 # Collections
 - Players
    - username [document]
-     - PlayerInfo [collection]
+     - Info [collection]
          - email [document]
          - number [document]
      - QRCodes [collection]
