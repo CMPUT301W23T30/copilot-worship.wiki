@@ -25,3 +25,4 @@ Welcome to the copilot-worship wiki!
 
 * [Meeting 2](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---February-9-2023)
 * [Meeting 3](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes-February-11-2023)
+* [Meeting 4](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes--March-02-2023)
