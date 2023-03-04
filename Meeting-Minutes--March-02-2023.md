@@ -33,7 +33,7 @@
 * Assign Shuli User Stories
 
 > Standup
-* Maarj
+* Maarij
    * Done
       - Test out Camera libraries
     * Will do
