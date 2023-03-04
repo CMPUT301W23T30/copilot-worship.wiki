@@ -8,7 +8,7 @@
 - [x] Xinheng Xie
 - [x] Christine
 - [x] Bohan
-- [ ] Shuli
+- [x] Shuli
 - [x] Maarij
 
 ***
