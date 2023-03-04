@@ -21,7 +21,7 @@
   * Christine will work on bottom UI fragment and Map
   * UI will switch using bundles and Intents with bottom navigation bar switching to new activities
   * Disable back button for now
-  * Schedule next meeting before Thursday
+  * Next meeting at Tuesday 6pm
 
 > DONE
    * Scrum role assignment
