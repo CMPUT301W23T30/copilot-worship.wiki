@@ -1,20 +1,22 @@
 # Collections
 - Players
    - username [document]
-     - Info [collection]
-         - email [document]
-         - number [document]
+         - username [attribute]
+         - email [attribute]
+         - number [attribute]
      - QRCodes [collection]
        - hash [ document ]
-          - Comments [collection]
+          - hash [ attribute]
+          - Comments [collection] # Unimplemented yet
              - comment[n] [documents] Where [n] is the current number of the comment
          
 - QRCodes
    - hash [document]
-      - QRInfo [collection]
-         - geolocation 
-         - picture
-         - score
+      - hash [attribute]
+      - location [attribute]
+      - picture [attribute] #Unimplemented
+      - score [attribute]
       - Players [collection]
-         - user[n] [documents]
+         - username [document]
+            - username [attribute]
  
