@@ -1,9 +1,9 @@
 # Collections
 - Players
    - username [document]
-         - username [attribute]
-         - email [attribute]
-         - number [attribute]
+        - username [attribute]
+        - email [attribute]
+        - number [attribute]
      - QRCodes [collection]
        - hash [ document ]
           - hash [ attribute]
