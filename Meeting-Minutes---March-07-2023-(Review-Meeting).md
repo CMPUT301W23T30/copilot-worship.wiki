@@ -1,4 +1,4 @@
-**Meeting Minutes - March 04 2023**
+**Meeting Minutes - March 07 2023**
 
 ***
 **ATTENDANCE**
@@ -29,8 +29,8 @@
 
 > Bohan
 - Working on taking photos
-- Bohan is having trouble with the phots and wants 
-- hashing and wants someone else to work on it
+- Having trouble with the photos
+- wants someone else to work on hashing
 > Maarij 
 - Done Adding player activity
 - Will work on ranking players 
@@ -38,18 +38,21 @@
 > Christine
 - Done Nav Bar
 - Will work on Add and delete for QR Gallery
-- Will work comments 
+- Will work on comments on QR Codes
+
 > Shuli
 - Finished the map activity 
 - Two buttons, jump to current location and toggle following
 - Will work on searching QR codes and displaying nearby QR Codes
+
 > Xinheng Xie
-- Finished gallery 
+- Finished QR gallery 
 - Has been handling the merges
 - Will continue to work on merges
 - Will work on a search player activity
+
 > Sean
-- Finshed usr
-- Will work on QR Code Database location adding.
+- Added functionality to user login page
+- Will work on QR Code Database location adding
 
 
