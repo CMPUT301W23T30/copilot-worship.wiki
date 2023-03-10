@@ -15,6 +15,12 @@
 
 **TAKEAWAYS**
 * We don't need to NOT geolocation search for the map
+* Sprint planning should have lists of stuff we plan to be done, so we can keep a good pace of development and good planning
+* Make sure to have review meeting
+* Good job merging!
+* Will do informal demos, and all members should speak about the stuff ya did
+* Demo might replace standup, but probably not
+
 
 # Standup
 ***
@@ -48,11 +54,11 @@
    * Added functions for the google maps, button to follow player and button to locate player
  
 * Will do
-   * Clarify about what we need to do abotu searching about qr codes
+   * Clarify about what we need to do about searching about QR codes
    * Will finish parts related to map
 
 * Troubles
-   * Google map api needs money
+   * Google map API needs money
    * Emulator doesn't work with map properly
 
 ***
