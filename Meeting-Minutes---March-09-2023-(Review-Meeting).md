@@ -20,7 +20,15 @@
 * Good job merging!
 * Will do informal demos, and all members should speak about the stuff ya did
 * Demo might replace standup, but probably not
-
+* Confirm sthings like geo, object and whether to store before adding qr to db
+* Relocate and follow should be one button
+* Maybe try atleast truncating the co-ords
+* Qr gallery Things are too small
+* Add labels to gallery to describe what the values mean
+* Stretch goal, navigate to qr codes on the map. If you have scanned qr code, display all info.
+* Consistency in back button. Should be the same everywhere
+* Its probably okay to not have a back button but keep in track ease of use and intuitiveness
+* Consistent colouring
 
 # Standup
 ***
