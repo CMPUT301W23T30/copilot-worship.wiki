@@ -29,6 +29,9 @@
 * Consistency in back button. Should be the same everywhere
 * Its probably okay to not have a back button but keep in track ease of use and intuitiveness
 * Consistent colouring
+* Consider variables for colours, to make changing easier
+* Good pace! So we can go above and beyond for more points
+
 
 # Standup
 ***
