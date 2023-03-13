@@ -1,2 +1,2 @@
-* Todo make this the actual image aahahah
-* https://drive.google.com/file/d/1od639KHfgnnUevsu9eHOg0mZX2C9hcDJ/view?usp=sharing
+* Open in new tab for better image viewing
+![](https://github.com/CMPUT301W23T30/copilot-worship/blob/UML-do-not-edit-or-delete/CMPUT%20301%20Project%20part%203-Page-2.drawio.png)
