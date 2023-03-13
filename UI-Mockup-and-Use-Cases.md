@@ -3,7 +3,7 @@
 Open in new tab to enlarge.\
 Temporary Pokemon icons retrieved from [here](https://pokemondb.net/sprites).
 
-![StoryBoard Screen drawio](https://user-images.githubusercontent.com/59641967/224833587-f6f01a39-3758-43d4-b60b-f28faeb19dd1.png)](https://user-images.githubusercontent.com/59641967/218339424-7563d3ba-02ff-4dd6-bd7e-8c66b10d94e1.png)
+![STORYBOARD SCREENS](https://user-images.githubusercontent.com/59641967/218339424-7563d3ba-02ff-4dd6-bd7e-8c66b10d94e1.png)
 
 ***
 
