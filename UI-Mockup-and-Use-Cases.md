@@ -1,11 +1,9 @@
 ## Story Board Screen Descriptions
 
-A snapshot of what our App currently looks like.
+Open in new tab to enlarge.\
+Temporary Pokemon icons retrieved from [here](https://pokemondb.net/sprites).
 
-Open in new tab to for better viewing.\
-Diagrams.net file [here](https://drive.google.com/open?id=14hVD9CXlBJmLniZUtWaXpSPbDDekyxwm&amp%3Busp=drive_copy&usp=drive_copy).
-
-![StoryBoard Screen drawio](https://user-images.githubusercontent.com/59641967/224833587-f6f01a39-3758-43d4-b60b-f28faeb19dd1.png)
+![StoryBoard Screen drawio](https://user-images.githubusercontent.com/59641967/224833587-f6f01a39-3758-43d4-b60b-f28faeb19dd1.png)](https://user-images.githubusercontent.com/59641967/218339424-7563d3ba-02ff-4dd6-bd7e-8c66b10d94e1.png)
 
 ***
 
