@@ -1,7 +1,9 @@
 ## Story Board Screen Descriptions
-Open in new tab to enlarge.\
-Diagrams.net file [here](https://drive.google.com/open?id=14hVD9CXlBJmLniZUtWaXpSPbDDekyxwm&amp%3Busp=drive_copy&usp=drive_copy).\
+
 A snapshot of what our App currently looks like.
+
+Open in new tab to for better viewing.\
+Diagrams.net file [here](https://drive.google.com/open?id=14hVD9CXlBJmLniZUtWaXpSPbDDekyxwm&amp%3Busp=drive_copy&usp=drive_copy).\
 
 ![STORYBOARD SCREEN](https://user-images.githubusercontent.com/59641967/224832492-15e33a71-7ac2-43ac-817a-7f0aea313c1e.png)
 
