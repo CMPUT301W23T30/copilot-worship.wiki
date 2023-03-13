@@ -1,6 +1,6 @@
 ## Story Board Screen Descriptions
 
-A snapshot of what our App currently looks like.\
+A snapshot of what our App currently looks like.
 
 Open in new tab to for better viewing.\
 Diagrams.net file [here](https://drive.google.com/open?id=14hVD9CXlBJmLniZUtWaXpSPbDDekyxwm&amp%3Busp=drive_copy&usp=drive_copy).
