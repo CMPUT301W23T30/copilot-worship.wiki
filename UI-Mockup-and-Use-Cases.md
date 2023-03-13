@@ -3,8 +3,7 @@ Open in new tab to enlarge.\
 Diagrams.net file [here](https://drive.google.com/open?id=14hVD9CXlBJmLniZUtWaXpSPbDDekyxwm&amp%3Busp=drive_copy&usp=drive_copy).\
 A snapshot of what our App currently looks like.
 
-![STORYBOARD SCREEN](https://drive.google.com/file/d/1Q4lLy0CcmQ_e5JslITOeZbG9ALqc6wvT/view?usp=share_link)
-
+![STORYBOARD SCREEN](https://user-images.githubusercontent.com/59641967/224832492-15e33a71-7ac2-43ac-817a-7f0aea313c1e.png)
 
 ***
 
