@@ -30,12 +30,11 @@ Welcome to the copilot-worship wiki!
 **MEETING MINUTES**
 
 * [Meeting 1](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---February-7-2023)
-
 * [Meeting 2](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---February-9-2023)
 * [Meeting 3](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes-February-11-2023)
 * [Meeting 4](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes--March-02-2023)
 * Sprint 1
-   * [Meeting 5 (Planning Meeting) ](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---March-04-2023-(Review-Meeting))
+   * [Meeting 5 (Planning Meeting) ](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---March-04-2023-(Planning-Meeting))
    * [Meeting 6 (Standup Meeting) ](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---March-07-2023-(Review-Meeting))
    * [Meeting 7 (TA Meeting/Project Demo)](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---March-09-2023-(Review-Meeting))
    * [Meeting 8 (Restrospective Meeting)](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---March-13-2023-(Restrospective-Meeting))
