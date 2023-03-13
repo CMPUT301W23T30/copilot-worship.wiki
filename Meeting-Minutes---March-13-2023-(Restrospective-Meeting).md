@@ -53,3 +53,37 @@
 * Could've done more, but it's not like they had time to do more
 * Added more stuff for adding and deleting QR codes
 * Will make up for deliverables for the project 
+
+***
+# TODO
+### Maarij
+* AddPlayerACtivity
+* MainAcitivity
+* QRCode
+
+### Bohan
+* Capture ACt
+* MainACtivity
+
+### Sean
+* Database
+* MainActivity
+* PlayerGallery
+* PlayerAdapter
+* Player
+* QRDisplayActivity
+
+### Christine
+* Gallery
+* GalleryAdapter
+* MainACtivity
+### Shuli
+* MapsActivty
+### Bohan
+* PhotoTake
+* QRScan
+
+### Sean X
+* Search Model
+* Search Player Activity
+* Search Player Adapter
