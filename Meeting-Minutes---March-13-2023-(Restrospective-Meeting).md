@@ -13,77 +13,42 @@
 ***
 
 
-**TAKEAWAYS**
-* make UML's for all our classes (Will add a draw.io link to wiki )
-* Intent for User stories that are done
-* We just need a map and a markers and radius of visibility. Nothing else.
-* Christine will do Bohan UML and Bohan will do his javadocs
-* Sean will do Shuli's Intent testing
-* Prioritize param and return tags for javadocs
+**FUTURE STUFF FOR TAKEAWAYS**
+* Global back button on the top left
+* swiper no swiping
+* no persistent nav bar
+* animation to move to where the button is
 
-# Review
-***
+
+# Planning
+
 ### Maarij
-* Sprint went well
-* Volunteered with a lot of things rather than focus
+* 02.05.01 - Naming. (probably done Tomorrow)
+* 02.05.02 - Visual rep (Probably done tomorrow)
 
-***
+### Bohan
+* 09.01.01 - Storing (small) images online
 
 ### Sean
-* Sprint went well
-* I wish we planned stuff more and could do more stuff
-
-***
+* Changing player information
+* 08.02.01
+* 07.02.01
+* look into drop-down commenting and clickable lists
+### Christine
+* 1.4.1
+* 1.0.6
+* Swipe to delete the feature in the gallery view
+* Make gallery view bigger
+* Concatenate long and lat of QR codes
 
 ### Shuli
-* Sprint went well
-
-***
-
-### Bohan
-* Sprint went well
-
-
-***
-### Xinheng Xie
-* Could've done more, but not a serious issue
-
-***
-### Christine
-* Could've done more, but it's not like they had time to do more
-* Added more stuff for adding and deleting QR codes
-* Will make up for deliverables for the project 
-
-***
-# TODO
-### Maarij
-* AddPlayerACtivity
-* MainAcitivity
-* QRCode
-
-### Bohan
-* Capture ACt
-* MainACtivity
-
-### Sean
-* Database
-* MainActivity
-* PlayerGallery
-* PlayerAdapter
-* Player
-* QRDisplayActivity
-
-### Christine
-* Gallery
-* GalleryAdapter
-* MainACtivity
-### Shuli
-* MapsActivty
-### Bohan
-* PhotoTake
-* QRScan
-
+* 06.01.01 
+   - A few functionalities to be implemented Clicking on the marker navigates us to the QR code 
+   - Scan the QR Code from the map
+   - Reset rotation in map back when clicking on the follow button
+* 02.01.01
+           
 ### Sean X
-* Search Model
-* Search Player Activity
-* Search Player Adapter
+* 2.3.1
+* 7.1.1
+* 7.2.1
