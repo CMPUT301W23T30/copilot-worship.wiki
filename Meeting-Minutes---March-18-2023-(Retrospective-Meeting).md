@@ -38,7 +38,7 @@
 
 ***
 ### Xinheng Xie
-* Could've done more, but not a serious issue
+* Sprint went well 
 
 ***
 ### Christine
