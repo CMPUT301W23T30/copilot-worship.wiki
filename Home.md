@@ -12,6 +12,13 @@ Welcome to the copilot-worship wiki!
 
 ***
 
+**Part 4 Deliverables**
+
+* [Final UI Mockup](https://github.com/CMPUT301W23T30/copilot-worship/wiki/UI-Mockup-and-Use-Cases-%5BUpdated%5D)
+* [Product Backlog](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Product-Backlog-and-User-Stories)
+* [Final UML](https://github.com/CMPUT301W23T30/copilot-worship/wiki/UML-Diagram)
+
+***
 **Part 3 Deliverables**
 
 * [Updated UI Mockup](https://github.com/CMPUT301W23T30/copilot-worship/wiki/UI-Mockup-and-Use-Cases-%5BUpdated%5D)
