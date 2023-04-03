@@ -26,27 +26,79 @@
 
 # Standup
 
-### Shuli
+### Christine
 * Done
- 
-* Will do
-   * Testing
-   * Commenting on QR Codes
-   * QR Scanning from map
+   * all previous user stories
 
-* Troubles
+* Todo
+   * Photos
+   * Fix profile xml
+   * Dont show cardview if no other players
+   * Change image for qrdisplay
+   * Javadoc
+   * better labels for item gallery
 
 
 ***
 ### Maarij
 * Done
- 
+  * Visual rep and names
+
 * Will do
-   * Testing
-   * Commenting on QR Codes
-   * QR Scanning from map
+   * Incorporate qreatures into all parts of the app
 
 * Troubles
+  * Pixel density for different devices
+
+
+***
+### Sean M
+* Done
+  * Leaderboard
+  * Editing player stuff
+  * Database queries are now safer
+
+* Will do
+   * UML, Documentation, Testing
+
+* Troubles
+  * Trying to do atomic transactions in firebase
+
+
+***
+
+### Shuli
+* Done
+  * Map fully functional
+
+* Will do
+   * UML, Documentation, Testing
+
+* Troubles
+  * Trying to take a picture from map activity
+
+
+***
+
+### Bohan
+* Done
+
+* Will do
+   * Saving pictures to the database
+
+* Troubles
+  * Trying to move code out of MainActivity
+
+
+***
+### Xinheng Xie
+* Done
+   * Previous User stories
+* Will do
+   * Fixing the bugs in search player
+
+* Troubles
+  * Search player causing duplicates to be on the screen
 
 
 ***
