@@ -49,3 +49,5 @@ Welcome to the copilot-worship wiki!
    * [Meeting 9 (Planning Meeting)](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---March-15-2023-(Planning-Meeting))
    * [Meeting 10 (TA Meeting/Project Demo)](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---March-16-2023-(TA-Demo-Meeting))
    * [Meeting 11 (Retrospective Meeting)](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---March-18-2023-(Retrospective-Meeting))
+* Sprint 3
+   * [Meeting 12(Planning Meeting)]()
