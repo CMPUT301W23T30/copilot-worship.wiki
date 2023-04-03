@@ -22,6 +22,7 @@
 * Total Score LeaderBoard and Highest Scoring QR Codes Ranking
 * Use android studio styles, themes and colours to make consistent UI
 * Make sure we show user when swiping that it deletes
+* make yourself assignees to pr
 
 # Standup
 
