@@ -19,21 +19,6 @@ Welcome to the copilot-worship wiki!
 * [Final UML](https://github.com/CMPUT301W23T30/copilot-worship/wiki/UML-Diagram)
 
 ***
-**Part 3 Deliverables**
-
-* [Updated UI Mockup](https://github.com/CMPUT301W23T30/copilot-worship/wiki/UI-Mockup-and-Use-Cases-%5BUpdated%5D)
-* [Product Backlog](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Product-Backlog-and-User-Stories)
-* [UML](https://github.com/CMPUT301W23T30/copilot-worship/wiki/UML-Diagram)
-
-***
-**Part 2 Deliverables**
-
-* [CRC Cards ](https://github.com/CMPUT301W23T30/copilot-worship/wiki/CRC-Cards)
-* [UI Mockup](https://github.com/CMPUT301W23T30/copilot-worship/wiki/UI-Mockup-and-Use-Cases)
-* [Product Backlog](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Product-Backlog-and-User-Stories)
-
-
-***
 **MEETING MINUTES**
 
 * [Meeting 1](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---February-7-2023)
@@ -54,3 +39,20 @@ Welcome to the copilot-worship wiki!
    * [Meeting 13(TA Meeting)](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---March-23-2023-(TA-Meeting))
    * [Meeting 14(Restrospective Meeting)](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---March-21-2023-(Retrospective-Meeting))
    * [Meeting 15 TA Meeting](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Meeting-Minutes---March-30-2023-(TA-Meeting-Product-Demo))
+
+***
+**Part 3 Deliverables**
+
+* [Updated UI Mockup](https://github.com/CMPUT301W23T30/copilot-worship/wiki/UI-Mockup-and-Use-Cases-%5BUpdated%5D)
+* [Product Backlog](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Product-Backlog-and-User-Stories)
+* [UML](https://github.com/CMPUT301W23T30/copilot-worship/wiki/UML-Diagram)
+
+***
+**Part 2 Deliverables**
+
+* [CRC Cards ](https://github.com/CMPUT301W23T30/copilot-worship/wiki/CRC-Cards)
+* [UI Mockup](https://github.com/CMPUT301W23T30/copilot-worship/wiki/UI-Mockup-and-Use-Cases)
+* [Product Backlog](https://github.com/CMPUT301W23T30/copilot-worship/wiki/Product-Backlog-and-User-Stories)
+
+
+***
